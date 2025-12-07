@@ -1,0 +1,10 @@
+C:\DOAN\buoi_5\buoi_5\obj\Debug\buoi_5.csproj.AssemblyReference.cache
+C:\DOAN\buoi_5\buoi_5\obj\Debug\buoi_5.Form1.resources
+C:\DOAN\buoi_5\buoi_5\obj\Debug\buoi_5.Properties.Resources.resources
+C:\DOAN\buoi_5\buoi_5\obj\Debug\buoi_5.csproj.GenerateResource.cache
+C:\DOAN\buoi_5\buoi_5\obj\Debug\buoi_5.csproj.CoreCompileInputs.cache
+C:\DOAN\buoi_5\buoi_5\bin\Debug\buoi_5.exe.config
+C:\DOAN\buoi_5\buoi_5\bin\Debug\buoi_5.exe
+C:\DOAN\buoi_5\buoi_5\bin\Debug\buoi_5.pdb
+C:\DOAN\buoi_5\buoi_5\obj\Debug\buoi_5.exe
+C:\DOAN\buoi_5\buoi_5\obj\Debug\buoi_5.pdb
